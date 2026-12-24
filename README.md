@@ -3,7 +3,7 @@
 # Samrudha Kshirsagar
 
 <a href="https://github.com/samrudha01codespace">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=00F5FF&center=true&vCenter=true&width=620&lines=Systems+Engineer+%26+Android+Architect;Building+x86_64+Kernels+in+Rust+(no_std);Shipping+Clean+Architecture+%26+Edge+AI+Pipelines" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=00F5FF&center=true&vCenter=true&width=580&lines=Software+Engineer;Android+Development+%7C+Rust+%7C+On-Device+AI;Building+reliable+software+that+ships" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -16,10 +16,10 @@
 
 ---
 
-### Currently Building
-- **AIsOS Kernel** — An x86_64 operating system written from scratch in `no_std` Rust using the LIMINE bootloader, targeting QEMU and bare metal.
-- **Android Systems Architecture** — Production-grade mobile applications built with Clean Architecture, MVVM, Jetpack Compose, and offline-first data pipelines.
-- **Edge AI Vision Pipeline** — End-to-end computer vision workflows moving from PyTorch training to ONNX export and TFLite on-device inference.
+### What I Work On
+- **Android Engineering** — Production mobile apps using Kotlin, Jetpack Compose, MVVM, Coroutines/Flow, and offline-first storage.
+- **Systems Programming** — Low-level development in Rust (`no_std`), exploring memory management, interrupts, and bare-metal execution.
+- **Applied AI / ML** — Training and deploying lightweight computer vision models on-device with PyTorch, ONNX, and TensorFlow Lite.
 
 ---
 
@@ -27,21 +27,21 @@
 
 | Project | Description | Stack | Status |
 | :--- | :--- | :--- | :--- |
-| [**AIsOS Kernel**](https://github.com/samrudha01codespace) | Custom physical/virtual memory allocator, interrupt handling, filesystem primitives, and a minimal syscall-driven shell. | Rust (`no_std`), x86_64, LIMINE, QEMU | In Progress |
-| [**Android Architecture Lab**](https://github.com/samrudha01codespace) | Reactive, offline-first Android apps featuring coroutine/Flow pipelines, Keystore security, and on-device ML. | Kotlin, Jetpack Compose, Room, Firebase, TFLite | Live |
-| [**AI Vision Pipeline**](https://github.com/samrudha01codespace) | Low-latency, memory-efficient computer vision inference running entirely at the edge without cloud dependencies. | PyTorch, OpenCV, ONNX, TFLite | Research |
+| [**AIsOS Kernel**](https://github.com/samrudha01codespace) | Experimental x86_64 kernel written in `no_std` Rust with the LIMINE bootloader, custom memory allocator, and a minimal shell. | Rust, x86_64, LIMINE, QEMU | In Progress |
+| [**Android Architecture Lab**](https://github.com/samrudha01codespace) | Android apps built with Jetpack Compose, Room, Firebase, Keystore security, and on-device TFLite inference. | Kotlin, Compose, Room, Firebase, TFLite | Live |
+| [**AI Vision Pipeline**](https://github.com/samrudha01codespace) | Computer vision workflow from PyTorch training to ONNX export and TFLite edge deployment. | PyTorch, OpenCV, ONNX, TFLite | Research |
 
 ---
 
-### Core Stack
+### Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=rust,linux,kotlin,java,androidstudio,python,pytorch,tensorflow,opencv,firebase,git,github&theme=dark&perline=12" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=kotlin,java,rust,python,androidstudio,pytorch,tensorflow,opencv,linux,firebase,git,github&theme=dark&perline=12" alt="Tech Stack" />
 </p>
 
 ---
 
-### Contributions
+### Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/samrudha01codespace/samrudha01codespace/output/github-contribution-grid-snake-dark.svg" />
