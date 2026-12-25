@@ -3,7 +3,7 @@
 # Samrudha Kshirsagar
 
 <a href="https://github.com/samrudha01codespace">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=00F5FF&center=true&vCenter=true&width=580&lines=Software+Engineer;Android+Development+%7C+Rust+%7C+On-Device+AI;Building+reliable+software+that+ships" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=00F5FF&center=true&vCenter=true&width=580&lines=Software+Engineer+%26+Architect;Android+Development+%7C+Rust+%7C+On-Device+AI;Building+reliable+software+that+ships" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -17,9 +17,9 @@
 ---
 
 ### What I Work On
-- **Android Engineering** — Production mobile apps using Kotlin, Jetpack Compose, MVVM, Coroutines/Flow, and offline-first storage.
+- **Android Engineering** — Production mobile apps built with Kotlin, Jetpack Compose, MVVM, Coroutines/Flow, and offline-first storage.
 - **Systems Programming** — Low-level development in Rust (`no_std`), exploring memory management, interrupts, and bare-metal execution.
-- **Applied AI / ML** — Training and deploying lightweight computer vision models on-device with PyTorch, ONNX, and TensorFlow Lite.
+- **Applied AI / ML** — Training and deploying lightweight computer vision and on-device LLM inference pipelines with PyTorch, ONNX, and TensorFlow Lite.
 
 ---
 
@@ -28,8 +28,8 @@
 | Project | Description | Stack | Status |
 | :--- | :--- | :--- | :--- |
 | [**AIsOS Kernel**](https://github.com/samrudha01codespace) | Experimental x86_64 kernel written in `no_std` Rust with the LIMINE bootloader, custom memory allocator, and a minimal shell. | Rust, x86_64, LIMINE, QEMU | In Progress |
-| [**Android Architecture Lab**](https://github.com/samrudha01codespace) | Android apps built with Jetpack Compose, Room, Firebase, Keystore security, and on-device TFLite inference. | Kotlin, Compose, Room, Firebase, TFLite | Live |
-| [**AI Vision Pipeline**](https://github.com/samrudha01codespace) | Computer vision workflow from PyTorch training to ONNX export and TFLite edge deployment. | PyTorch, OpenCV, ONNX, TFLite | Research |
+| [**Android Architecture Lab**](https://github.com/samrudha01codespace) | Production Android apps built with Jetpack Compose, Room, Firebase, Keystore security, and on-device TFLite inference. | Kotlin, Compose, Room, Firebase, TFLite | Live |
+| [**AI Vision Pipeline**](https://github.com/samrudha01codespace) | End-to-end computer vision workflow from PyTorch training to ONNX export and TFLite edge deployment. | PyTorch, OpenCV, ONNX, TFLite | Research |
 
 ---
 
@@ -50,6 +50,5 @@
 </picture>
 
 <div align="center">
-  <img height="150" src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=samrudha01codespace&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00f5ff&icon_color=00f5ff&text_color=c9d1d9" />
-  <img height="150" src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=samrudha01codespace&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00f5ff&text_color=c9d1d9" />
+  <img src="https://raw.githubusercontent.com/samrudha01codespace/samrudha01codespace/output/metrics.svg" alt="GitHub Telemetry" width="100%" />
 </div>
